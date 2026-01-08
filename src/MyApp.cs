@@ -11,16 +11,17 @@ sf ifNil: [
     sf at: 2 put: (FileStream forceNewFileNamed: 'temp.changes').
 ]!
 
+'From Squeak5.3 of 21 April 2020 [latest update: #19431] on 18 October 2020 at 10:48:33 am'!
 Object subclass: #Calculator
 	instanceVariableNames: ''
 	classVariableNames: ''
 	poolDictionaries: ''
 	category: 'MyApp'!
 
-!Calculator methodsFor: 'operations'!
+!Calculator methodsFor: 'arithmetic'!
 add: aNumber to: anotherNumber
-	^aNumber + anotherNumber! !
+	^ aNumber + anotherNumber! !
 
-!Calculator methodsFor: 'operations'!
+!Calculator methodsFor: 'arithmetic'!
 subtract: aNumber from: anotherNumber
-	^anotherNumber - aNumber! !
+	^ anotherNumber - aNumber! !
