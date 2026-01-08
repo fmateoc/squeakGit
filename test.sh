@@ -18,7 +18,7 @@ fi
 echo "Running Squeak Tests..."
 # -vm-sound-null: Prevents audio hangs
 # -vm-display-null: Prevents X11 errors
-"$VM" -noevents -vm-display-null -vm-sound-null "$IMAGE" -c "$(pwd)" -f "$RUNNER" &
+"$VM" -noevents -vm-display-null -vm-sound-null "$IMAGE" -c "$(pwd)" -d "Smalltalk openSourceFiles. MultiByteFileStream guessDefaultLineEndConvention" -f "$RUNNER" &
 
 # Capture the Process ID (PID) of the last background command
 PID=$!

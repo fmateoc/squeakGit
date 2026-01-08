@@ -1,3 +1,4 @@
+"MyTests.cs: Tests for Calculator class"
 TestCase subclass: #CalculatorTest
 	instanceVariableNames: 'calculator'
 	classVariableNames: ''

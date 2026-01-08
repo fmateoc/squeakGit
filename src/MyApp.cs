@@ -1,3 +1,4 @@
+"MyApp.cs: Simple Calculator class"
 "Fix for missing SourceFiles in headless environment"
 | sf |
 sf := Smalltalk at: #SourceFiles ifAbsent: [nil].
